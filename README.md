@@ -49,7 +49,9 @@ BirthdayBuzz/
 - Xcode with iOS 18+ SDK (interactive widget buttons require it)
 - iOS or macOS 18+ device or simulator
 
-## Features
+## To Do List
+
+### Features
 
 - [ ] Display: Get an optional reminder ahead of time about an upcoming birthday
         Maybe: Add a star on the "everyone" page and if you star a person, you get
@@ -61,7 +63,15 @@ BirthdayBuzz/
 - [ ] Widgets: Read https://developer.apple.com/design/human-interface-guidelines/widgets/#Previews-and-placeholders
         and make appropriate updates, e.g. coloring the "Add" button
 
-## Testing
+### Submit to App Store
+
+- [ ] Take screenshots on various devices
+- [ ] Test with large accessibility text (Settings -> Accessibility -> Display & Text Size)
+- [ ] Test with VoiceOver: Add accessibility naming e.g. for checkmarks
+- [ ] Test on smallest and largest devices: iPhone SE, Pro Max, macOS
+- [ ] Test on dark mode and light mode
+
+## Manual test list
 
 - [x] Notifications: morning and night
 - [x] Add Person: What if no date is set? -> Has default value, not possible
@@ -75,11 +85,3 @@ BirthdayBuzz/
 - [x] Same person repeated multiple times (same name, same birthday)
 - [x] Import/Export behavior: happy path, repeat name+bday, same name different bday, etc.
 - [x] Lock screen widgets: Circle and rectangle, long names, many people, happy path
-
-## App Store Submission
-
-- [ ] Take screenshots on various devices
-- [ ] Test with large accessibility text (Settings -> Accessibility -> Display & Text Size)
-- [ ] Test with VoiceOver: Add accessibility naming e.g. for checkmarks
-- [ ] Test on smallest and largest devices: iPhone SE, Pro Max, macOS
-- [ ] Test on dark mode and light mode
